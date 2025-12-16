@@ -12,3 +12,5 @@ doing work
 doing another work
 
 stash 2
+
+add fix for pinkmode
