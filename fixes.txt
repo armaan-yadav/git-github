@@ -1,2 +1,3 @@
 i am fixing something
-another bug fixed 
+another bug fixed
+third bug fixed. 
